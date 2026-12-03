@@ -1,7 +1,7 @@
 # Three.js miner for prompt photos
 
-Each prompt photo gets Three.js drafts from the competition witness; their renders are compared with the photo
-and the best ones are reworked over several rounds before a single module is handed back within the limits.
+Each prompt photo gets Three.js drafts from the competition witness; their renders are compared with the photo,
+rewrites follow an ordered part list and a photo-matching checklist, and one module is returned within the limits.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
